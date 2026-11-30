@@ -1,0 +1,9 @@
+#profile-title: رادار — LIECHTENSTEIN (LI)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
+# رادار — LIECHTENSTEIN (LI) — 1 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vless://c086ebf9-79b8-4da8-aaf0-3d243dc945ee@45.15.169.84:777?encryption=none&security=reality&sni=it.nvidia.com&pbk=kuU6kCQnPZSnNxA2oAy3tBwE3puma1NOSAsrH-DiJmo&sid=06c60aeaf70291&type=grpc#LI 🇱🇮 | رادار | DE02D3

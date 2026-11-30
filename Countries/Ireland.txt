@@ -2,10 +2,13 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
-# رادار — IRELAND (IE) — 3 configs
+# رادار — IRELAND (IE) — 6 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vmess://eyJ2IjoiMiIsInBzIjoiSUUg8J+HrvCfh6ogfCDYsdin2K/Yp9ixIHwgMDM3NjBEIiwiYWRkIjoiNTQuMjI5LjE1MS45NyIsInBvcnQiOiI1OTIzNiIsImlkIjoiMjM4N2JmYmMtMTBhNi00YmQ3LWRjNTUtN2NiYTk1NGNlNmU4IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiaHR0cCIsInRscyI6IiIsImFscG4iOiIiLCJwYXRoIjoiLyIsImhvc3QiOiJ0bXMuZGluZ3RhbGsuY29tIn0=
-vmess://eyJ2IjoiMiIsInBzIjoiSUUg8J+HrvCfh6ogfCDYsdin2K/Yp9ixIHwgQTNEOERGIiwiYWRkIjoiNTQuMjI5LjE1MS45NyIsInBvcnQiOiI1OTIzNiIsImlkIjoiMjM4N2JmYmMtMTBhNi00YmQ3LWRjNTUtN2NiYTk1NGNlNmU4IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiaHR0cCIsInRscyI6IiIsImFscG4iOiIiLCJwYXRoIjoiLyJ9
-vless://a7595994-695d-484e-bfcb-e9fbb73cfa39@83.141.92.168:443?security=reality&encryption=none&pbk=kpQWnVk3fEJXfPGFsMerUoPV_ZqUJUJFRnF1FvKyhRY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=sladovna.russianpiwo.fun&sid=7a7d19880a9ee786#IE 🇮🇪 | رادار | 09E23C
+vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@83.141.91.114:443?security=reality&encryption=none&pbk=PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=1ef51449#IE 🇮🇪 | رادار | 35D097
+vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@83.141.91.113:443?security=reality&encryption=none&pbk=kka6kazYL9plTzCtPdFAWXxGFgdXYPcoJH47kCFNimI&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=388b930d#IE 🇮🇪 | رادار | DAB2CE
+vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@83.141.74.58:443?security=reality&encryption=none&pbk=OPqpiPHg4PwPwe4au_D_CtON_mhEbih5ccYcAjY-Zz4&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=c4e18b88#IE 🇮🇪 | رادار | 58039E
+vless://8c0676ea-ac9f-4de5-9c6f-b0de31e38704@83.141.70.167:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=ch.primarymaster.online&fp=chrome&pbk=rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY&sid=8b8dd8a1c0c468d3&type=tcp&headerType=none#IE 🇮🇪 | رادار | 6D8556
+vless://8c0676ea-ac9f-4de5-9c6f-b0de31e38704@83.141.70.167:443?&security=reality&flow=xtls-rprx-vision&pbk=rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY&sid=8b8dd8a1c0c468d3&fp=chrome&sni=ch.primarymaster.online&type=tcp&headerType=none&host=ch.primarymaster.online&path=%2F#IE 🇮🇪 | رادار | D7F15F
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@83.141.95.172:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=kAfKLqqj_z-eC7IuDGnXxwnWTtYoGlgOEjuC7efcCnA&sid=72e12fcf01e0bd79&sni=da5d47t.ch5.h1clayd.click&encryption=none&type=tcp#IE 🇮🇪 | رادار | CBC417

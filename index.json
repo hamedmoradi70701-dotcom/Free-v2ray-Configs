@@ -1,11 +1,11 @@
 {
   "brand": "رادار",
   "generator": "رادارBot aggregator",
-  "updated_at": "2026-11-17T19:09:42.093827+00:00",
-  "updated_at_unix": 1794942582,
-  "next_update_eta": "2026-11-17T19:24:42.093827+00:00",
+  "updated_at": "2026-11-30T06:36:24.662525+00:00",
+  "updated_at_unix": 1796020584,
+  "next_update_eta": "2026-11-30T06:51:24.662525+00:00",
   "update_interval_minutes": 15,
-  "elapsed_seconds": 37.6,
+  "elapsed_seconds": 35.0,
   "raw_base": "https://raw.githubusercontent.com/hamedmoradi70701-dotcom/Free-v2ray-Configs/main",
   "cdn_base": "https://cdn.jsdelivr.net/gh/hamedmoradi70701-dotcom/Free-v2ray-Configs@main",
   "primary_base": "https://raw.githubusercontent.com/hamedmoradi70701-dotcom/Free-v2ray-Configs/main",
@@ -23,22 +23,25 @@
   },
   "categories": {
     "all": {
-      "unique": 19918,
+      "unique": 16961,
       "broken": 1,
-      "duplicates": 17174,
-      "total_fetched": 37353,
-      "active_sources": 32,
+      "duplicates": 14224,
+      "total_fetched": 31244,
+      "active_sources": 26,
       "protocols": {
-        "vless": 7633,
-        "vmess": 5992,
-        "shadowsocks": 3647,
-        "trojan": 2238,
-        "hysteria2": 251,
-        "socks": 96,
-        "shadowsocksr": 52,
-        "hysteria": 7,
-        "anytls": 1,
-        "ssvless": 1
+        "vless": 6294,
+        "vmess": 6105,
+        "shadowsocks": 2915,
+        "trojan": 1237,
+        "hysteria2": 271,
+        "socks": 59,
+        "shadowsocksr": 49,
+        "hysteria": 14,
+        "anytls": 13,
+        "essss": 1,
+        "vlessss": 1,
+        "vlessvless": 1,
+        "vmessss": 1
       },
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/hamedmoradi70701-dotcom/Free-v2ray-Configs/main/all/configs.txt",
@@ -52,22 +55,25 @@
       }
     },
     "heavy": {
-      "unique": 17262,
+      "unique": 13815,
       "broken": 1,
-      "duplicates": 11697,
-      "total_fetched": 29218,
-      "active_sources": 21,
+      "duplicates": 8740,
+      "total_fetched": 22612,
+      "active_sources": 16,
       "protocols": {
-        "vless": 7126,
-        "vmess": 4117,
-        "shadowsocks": 3613,
-        "trojan": 2114,
-        "hysteria2": 136,
-        "socks": 95,
-        "shadowsocksr": 52,
-        "hysteria": 7,
-        "anytls": 1,
-        "ssvless": 1
+        "vless": 5632,
+        "vmess": 3986,
+        "shadowsocks": 2839,
+        "trojan": 1079,
+        "hysteria2": 140,
+        "socks": 59,
+        "shadowsocksr": 49,
+        "hysteria": 14,
+        "anytls": 13,
+        "essss": 1,
+        "vlessss": 1,
+        "vlessvless": 1,
+        "vmessss": 1
       },
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/hamedmoradi70701-dotcom/Free-v2ray-Configs/main/heavy/configs.txt",
@@ -81,18 +87,17 @@
       }
     },
     "light": {
-      "unique": 6151,
+      "unique": 6480,
       "broken": 0,
-      "duplicates": 1982,
-      "total_fetched": 8135,
-      "active_sources": 11,
+      "duplicates": 2150,
+      "total_fetched": 8632,
+      "active_sources": 10,
       "protocols": {
-        "vmess": 4268,
-        "vless": 1098,
-        "shadowsocks": 299,
-        "trojan": 286,
-        "hysteria2": 197,
-        "hysteria": 2,
+        "vmess": 4567,
+        "vless": 1155,
+        "shadowsocks": 380,
+        "hysteria2": 208,
+        "trojan": 169,
         "socks": 1
       },
       "files": {
@@ -108,16 +113,19 @@
     }
   },
   "protocols": {
-    "vless": 7633,
-    "vmess": 5992,
-    "shadowsocks": 3647,
-    "trojan": 2238,
-    "hysteria2": 251,
-    "socks": 96,
-    "shadowsocksr": 52,
-    "hysteria": 7,
-    "anytls": 1,
-    "ssvless": 1,
+    "vless": 6294,
+    "vmess": 6105,
+    "shadowsocks": 2915,
+    "trojan": 1237,
+    "hysteria2": 271,
+    "socks": 59,
+    "shadowsocksr": 49,
+    "hysteria": 14,
+    "anytls": 13,
+    "essss": 1,
+    "vlessss": 1,
+    "vlessvless": 1,
+    "vmessss": 1,
     "tuic": 0,
     "wireguard": 0,
     "juicity": 0,
@@ -167,14 +175,14 @@
     "light_count": 14,
     "heavy_count": 26,
     "total_count": 40,
-    "healthy": 32,
+    "healthy": 26,
     "unhealthy": 0,
     "health_url": "https://raw.githubusercontent.com/hamedmoradi70701-dotcom/Free-v2ray-Configs/main/health.json",
     "health_url_mirror": "https://cdn.jsdelivr.net/gh/hamedmoradi70701-dotcom/Free-v2ray-Configs@main/health.json"
   },
   "cascade_categories": {
     "verified": {
-      "unique": 1039,
+      "unique": 1096,
       "criterion": "a real proxied request succeeded in ALL rounds of this run",
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/hamedmoradi70701-dotcom/Free-v2ray-Configs/main/verified/configs.txt",
@@ -188,7 +196,7 @@
       }
     },
     "fast": {
-      "unique": 644,
+      "unique": 785,
       "criterion": "verified AND median delay across all rounds is under the threshold",
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/hamedmoradi70701-dotcom/Free-v2ray-Configs/main/fast/configs.txt",
@@ -202,7 +210,7 @@
       }
     },
     "secure": {
-      "unique": 689,
+      "unique": 681,
       "criterion": "verified AND forward secrecy ((EC)DHE via TLS/REALITY/QUIC) AND certificate validation not disabled",
       "files": {
         "configs_txt": "https://raw.githubusercontent.com/hamedmoradi70701-dotcom/Free-v2ray-Configs/main/secure/configs.txt",
@@ -229,8 +237,8 @@
     "url_mirror": "https://cdn.jsdelivr.net/gh/hamedmoradi70701-dotcom/Free-v2ray-Configs@main/subs/golden.txt"
   },
   "countries": {
-    "count": 45,
-    "configs": 1039,
+    "count": 47,
+    "configs": 1096,
     "source": "verified",
     "criterion": "verified configs grouped by the server's country (GeoIP); one .txt per country",
     "index": "https://raw.githubusercontent.com/hamedmoradi70701-dotcom/Free-v2ray-Configs/main/Countries/index.json",
