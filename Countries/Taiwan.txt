@@ -2,8 +2,10 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
-# رادار — TAIWAN (TW) — 1 configs
+# رادار — TAIWAN (TW) — 3 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://ead3595f-4020-4e76-a3ec-c248e1a2f2f7@free.fugui.lol:47396?encryption=none&flow=xtls-rprx-vision&fp=ios&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&security=reality&sid=fa514b83&sni=swdist.apple.com&type=tcp#TW 🇹🇼 | رادار | 2F5748
+vless://6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35@103.246.219.152:443?flow=xtls-rprx-vision&fp=firefox&pbk=QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg&security=reality&sid=5524f861c3b5d537&sni=www.apple.com&type=tcp#TW 🇹🇼 | رادار | FA6D4E
+vless://6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35@sky1.tw.fastline0927.com:443?flow=xtls-rprx-vision&fp=chrome&pbk=QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg&security=reality&sid=5524f861c3b5d537&sni=www.apple.com&type=tcp#TW 🇹🇼 | رادار | B4C87A
+vless://6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35@sky1.tw.fastline0927.com:443?flow=xtls-rprx-vision&fp=chrome&host=www.apple.com&path=%2F&pbk=QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg&security=reality&sid=5524f861c3b5d537&sni=www.apple.com&type=tcp#TW 🇹🇼 | رادار | 904F9A
