@@ -1,9 +1,9 @@
-#profile-title: رادار — VIETNAM (VN)
+#profile-title: رادار — SAUDI ARABIA (SA)
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
-# رادار — VIETNAM (VN) — 1 configs
+# رادار — SAUDI ARABIA (SA) — 1 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?security=none&type=tcp#VN 🇻🇳 | رادار | DE68F9
+vless://e332f028-d343-5b44-8016-b3130f39e133@81.208.170.142:1500?security=reality&encryption=none&pbk=VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE&fp=random&type=grpc&sni=www.ebay.com&sid=775eb6408888248e#SA 🇸🇦 | رادار | 18158B

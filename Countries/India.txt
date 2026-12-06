@@ -6,4 +6,4 @@
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://7d53c50c-3abf-4cb5-9d58-e7a42ce1d1c6@148.113.5.22:443?security=reality&encryption=none&pbk=Z427KvuqeeUvrRo-BDKuc9xG5t0z0y4zAnhA_NIFFwI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=7ff98efcced3fd5b#IN 🇮🇳 | رادار | A9A46D
+vless://781d1198-acd2-4aa9-a823-6452b469a330@wallweb-f078.shipzo.tech:443?path=%2Fvless&security=tls&encryption=none&insecure=0&host=wallweb-f078.shipzo.tech&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-f078.shipzo.tech#IN 🇮🇳 | رادار | C32D50

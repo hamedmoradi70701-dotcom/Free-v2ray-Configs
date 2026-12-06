@@ -2,16 +2,24 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
-# رادار — RUSSIA (RU) — 9 configs
+# رادار — RUSSIA (RU) — 17 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://27f26dee-9cf1-4cca-93f8-9ac23d311408@147.45.47.101:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sid=6ba85179e30d4fc2&sni=apple.com&type=tcp#RU 🇷🇺 | رادار | 77BE9F
-vless://2ae0670d-0bdf-409e-9a55-4e970252d378@37.235.247.81:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sid=6ba85179e30d4fc2&sni=apple.com&type=tcp#RU 🇷🇺 | رادار | 96B587
-vless://32b5ca9b-3f81-4031-965d-e8b074216e8d@201.24.121.243:443?sni=kk-ru24a1.testkknegr.online&alpn=h2&type=grpc&serviceName=vlgrpc&fp=chrome&security=tls#RU 🇷🇺 | رادار | 711BAA
-vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@201.51.12.98:443?security=tls&sni=vps3.nemnogogo.com&type=grpc&serviceName=mobile.api.Event&fp=firefox&alpn=h2#RU 🇷🇺 | رادار | 761CBD
-vless://4cabcd59-a405-4c00-96f5-03507e1e28fa@188.225.73.41:443?security=tls&encryption=none&insecure=0&type=grpc&serviceName=cache.sync.v1&allowInsecure=0&sni=cadrin.wtf#RU 🇷🇺 | رادار | 44ABD3
-vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@vps3.nemnogogo.com:443?encryption=none&security=tls&serviceName=mobile.api.Event&sni=vps3.nemnogogo.com&type=grpc#RU 🇷🇺 | رادار | B1C4D0
-vless://f09ca6e3-c547-4f91-95f5-77f34c4282ac@109.71.245.99:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=zICjcFkqI720WzWpHXRLjSFYmcu4Hd0jk1iDEo1nUAU&security=reality&sid=c27a26812e5d2208&sni=www.yandex.ru&type=tcp#RU 🇷🇺 | رادار | 9C79BA
-vless://4b50270b-5caf-4c34-b3da-17b4525604a6@luminexorizon.ink:443?encryption=none&type=grpc&mode=gun&serviceName=glush.de3.v1&security=tls&sni=luminexorizon.ink&alpn=h2&fp=safari#RU 🇷🇺 | رادار | 5D1860
-vless://ebd1c0d6-7ff4-4b9f-8692-237517a27a64@tg.skvoz-dpi.com:443?encryption=none&type=tcp&flow=xtls-rprx-vision&security=reality&pbk=mza5Hn1aolSz65qu-UwvBP3oesxMe25r11o4nxvikF0&sni=skvoz-dpi.com&fp=qq&sid=93ae75024604f796#RU 🇷🇺 | رادار | 3198F8
+vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?flow=xtls-rprx-vision&security=tls&encryption=none&sni=api-v1-6b10251e.vmagnum.win&alpn=h2&fp=firefox&type=tcp&path=/#RU 🇷🇺 | رادار | 21CFC7
+vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.230:8443?sni=api-v1-6b10251e.vmagnum.win&alpn=h2&flow=xtls-rprx-vision&fp=firefox&security=tls#RU 🇷🇺 | رادار | 6E6FFC
+vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@nl.alpheratzz.org:8443?security=tls&alpn=h2&encryption=none&insecure=0&host=nl.alpheratzz.org&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b10251e.vmagnum.win#RU 🇷🇺 | رادار | 29125F
+vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b10251e.vmagnum.win#RU 🇷🇺 | رادار | E09134
+vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@196.240.125.18:8443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=api-v1-6b0eb825.vmagnum.win#RU 🇷🇺 | رادار | 12DED5
+vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@196.240.125.226:8443?security=tls&alpn=h2&encryption=none&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api-v1-6b0f0c5e.vmagnum.win#RU 🇷🇺 | رادار | 0FC2AF
+vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=api-v1-6b10251e.vmagnum.win&type=tcp&headerType=none&path=/#RU 🇷🇺 | رادار | 6FA9E0
+vless://9a14a0b0-fe92-4d5e-aeb6-2367c8440207@48.102.213.255:443?type=xhttp&encryption=none&host=ru1.meowcat.me&path=/3d1dff6cb6b2&mode=auto&security=tls&sni=ru1.meowcat.me&alpn=h2&fp=chrome#RU 🇷🇺 | رادار | CA7E80
+vless://fbcfc513-04da-40dc-ae87-c48466dd1d35@46.149.68.20:8457?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ads.x5.ru&pbk=Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA&sid=802d309a6102f126&fp=chrome#RU 🇷🇺 | رادار | F6597C
+vless://ad295072-0049-4981-a9aa-6314c43e87e5@n4.fernstatic.com:443?type=xhttp&security=reality&sni=n4.fernstatic.com&fp=chrome&pbk=0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo&sid=3b1a6acf74e481e7&mode=auto#RU 🇷🇺 | رادار | 658831
+vless://ad295072-0049-4981-a9aa-6314c43e87e5@31.58.191.93:443?mode=auto&path=/&security=reality&encryption=none&pbk=0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo&host=31.58.191.93&type=xhttp&sni=n4.fernstatic.com&sid=3b1a6acf74e481e7#RU 🇷🇺 | رادار | 0BCA3A
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.92.143.22:443?type=xhttp&security=reality&fp=chrome&pbk=_NYsDQ9L1VzkIq24rFHS6jhqZS-0MoWnH1niOwlon1U&sid=5f848932f8ec5dcd&sni=878a3bx.pl17.hopnode.icu&path=/405a9161442e&mode=auto#RU 🇷🇺 | رادار | 064BB8
+vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=baza221.wba-pn.ru#RU 🇷🇺 | رادار | A04DE1
+vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31010?security=reality&type=raw&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net&fp=firefox&flow=xtls-rprx-vision&sid=2fb1f0c5f355bb10&pbk=KawfTtg-gA1i0gYyhnYOJqJ2a2ccAdWg-UajwqdMv0E#RU 🇷🇺 | رادار | 6E6AAE
+vless://b432a23a-acff-425c-bf69-70480cd6ed09@188.225.76.62:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=noda2.worldfly.io&fp=chrome&pbk=EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8&sid=24bdc58c105351b9&type=tcp&headerType=none#RU 🇷🇺 | رادار | FB58D0
+trojan://5GLNLmNZFM@159.194.246.98:2053?security=tls&sni=159.194.246.98#RU 🇷🇺 | رادار | 937DB5
+vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31001?&security=reality&flow=xtls-rprx-vision&pbk=2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc&sid=5bc6cbb663c9561d&fp=firefox&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net&type=tcp&headerType=none&host=a7e9803d2255.j.cloudfront.hls.ttvnw.net&path=%2F#RU 🇷🇺 | رادار | F8201A

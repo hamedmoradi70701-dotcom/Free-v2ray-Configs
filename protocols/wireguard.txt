@@ -1,0 +1,6 @@
+#profile-title: رادار — WIREGUARD
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
+# رادار — wireguard — 1 configs
+wireguard://OEysS%2F3kryZt7O%2FRobQFlmPatDWuUl9bwef0IoMX%2FUo%3D@8.6.112.58:908/?mtu=1280&publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&reserved=0%2C0%2C0&udp=1&address=172.16.0.2%2F32%2C2606%3A4700%3A110%3A8e4e%3A939b%3Ab987%3A39aa%3Ac46c%2F128#US 🇺🇸 | رادار | 36FACD

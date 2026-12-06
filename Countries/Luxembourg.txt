@@ -1,9 +1,9 @@
-#profile-title: رادار — TAIWAN (TW)
+#profile-title: رادار — LUXEMBOURG (LU)
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
-# رادار — TAIWAN (TW) — 1 configs
+# رادار — LUXEMBOURG (LU) — 1 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://ead3595f-4020-4e76-a3ec-c248e1a2f2f7@free.fugui.lol:47396?encryption=none&flow=xtls-rprx-vision&fp=ios&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&security=reality&sid=fa514b83&sni=swdist.apple.com&type=tcp#TW 🇹🇼 | رادار | 2F5748
+vless://3058f9e6-0276-479c-98dc-55c1187bdbcc@subgift2.gcorecdn.com:443?security=tls&type=ws&path=%2Ft.me-SubGift&host=subgift2.gcorecdn.com&sni=subgift2.gcorecdn.com&fp=chrome&flow=xtls-rprx-vision&encryption=mlkem768x25519plus.native.0rtt.akSjofdKlYOGikwg9mLebADYefVsD4ONpod8kMs4Vhk#LU 🇱🇺 | رادار | EB5A9A
