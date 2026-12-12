@@ -1,0 +1,23 @@
+#profile-title: رادار — KAZAKHSTAN (KZ)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
+# رادار — KAZAKHSTAN (KZ) — 15 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision-udp443&sni=6b128932-v4.cervantes.org.uk#KZ 🇰🇿 | رادار | 0ED005
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.251:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ 🇰🇿 | رادار | FA8F0D
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.221:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ 🇰🇿 | رادار | C30DAC
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.222:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ 🇰🇿 | رادار | 67AD1C
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#KZ 🇰🇿 | رادار | 000400
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=edge&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#KZ 🇰🇿 | رادار | 499514
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.206:8443?flow=xtls-rprx-vision&fp=chrome&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ 🇰🇿 | رادار | 931A1F
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?flow=xtls-rprx-vision&fp=chrome&path=%2F&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#KZ 🇰🇿 | رادار | 9321B7
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.220:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none#KZ 🇰🇿 | رادار | 3FC17C
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.213:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome#KZ 🇰🇿 | رادار | 23EDE7
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.230:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#KZ 🇰🇿 | رادار | 68D5E4
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.238:8443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#KZ 🇰🇿 | رادار | 128BCB
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.236:8443?allowInsecure=1&insecure=1&type=tcp&security=tls&sni=6b128932-v4.cervantes.org.uk&flow=xtls-rprx-vision#KZ 🇰🇿 | رادار | 9B1DCC
+vless://fa906181-5d9b-4ff6-8a81-e6148ce4ece7@5.180.27.134:443?security=reality&encryption=none&pbk=qljbddkyGqBkkOnPdvgw4s6HX_iyEUB2qesNM1qiFg0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=kz.koteika3528.dev&sid=36f3c7#KZ 🇰🇿 | رادار | 80F1E3
+vless://9f8eb995-e392-41e8-94c4-ba8d84c96030@185.224.210.89:443?security=reality&encryption=none&pbk=UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg&headerType=none&fp=chrome&type=tcp&sni=google.com&sid=31#KZ 🇰🇿 | رادار | 4E618E

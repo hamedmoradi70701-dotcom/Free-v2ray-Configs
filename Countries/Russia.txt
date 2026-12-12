@@ -2,16 +2,21 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
-# رادار — RUSSIA (RU) — 9 configs
+# رادار — RUSSIA (RU) — 14 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://27f26dee-9cf1-4cca-93f8-9ac23d311408@147.45.47.101:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sid=6ba85179e30d4fc2&sni=apple.com&type=tcp#RU 🇷🇺 | رادار | 77BE9F
-vless://2ae0670d-0bdf-409e-9a55-4e970252d378@37.235.247.81:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sid=6ba85179e30d4fc2&sni=apple.com&type=tcp#RU 🇷🇺 | رادار | 96B587
-vless://32b5ca9b-3f81-4031-965d-e8b074216e8d@201.24.121.243:443?sni=kk-ru24a1.testkknegr.online&alpn=h2&type=grpc&serviceName=vlgrpc&fp=chrome&security=tls#RU 🇷🇺 | رادار | 711BAA
-vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@201.51.12.98:443?security=tls&sni=vps3.nemnogogo.com&type=grpc&serviceName=mobile.api.Event&fp=firefox&alpn=h2#RU 🇷🇺 | رادار | 761CBD
-vless://4cabcd59-a405-4c00-96f5-03507e1e28fa@188.225.73.41:443?security=tls&encryption=none&insecure=0&type=grpc&serviceName=cache.sync.v1&allowInsecure=0&sni=cadrin.wtf#RU 🇷🇺 | رادار | 44ABD3
-vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@vps3.nemnogogo.com:443?encryption=none&security=tls&serviceName=mobile.api.Event&sni=vps3.nemnogogo.com&type=grpc#RU 🇷🇺 | رادار | B1C4D0
-vless://f09ca6e3-c547-4f91-95f5-77f34c4282ac@109.71.245.99:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=zICjcFkqI720WzWpHXRLjSFYmcu4Hd0jk1iDEo1nUAU&security=reality&sid=c27a26812e5d2208&sni=www.yandex.ru&type=tcp#RU 🇷🇺 | رادار | 9C79BA
-vless://4b50270b-5caf-4c34-b3da-17b4525604a6@luminexorizon.ink:443?encryption=none&type=grpc&mode=gun&serviceName=glush.de3.v1&security=tls&sni=luminexorizon.ink&alpn=h2&fp=safari#RU 🇷🇺 | رادار | 5D1860
-vless://ebd1c0d6-7ff4-4b9f-8692-237517a27a64@tg.skvoz-dpi.com:443?encryption=none&type=tcp&flow=xtls-rprx-vision&security=reality&pbk=mza5Hn1aolSz65qu-UwvBP3oesxMe25r11o4nxvikF0&sni=skvoz-dpi.com&fp=qq&sid=93ae75024604f796#RU 🇷🇺 | رادار | 3198F8
+vless://6b79c862-21da-4a27-aba4-40a08d4a5464@196.240.4.28:443?mode=auto&security=tls&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=6b79c862.ferrin.uk#RU 🇷🇺 | رادار | CC69F2
+vless://687393f3-e3fb-4f25-a4d8-325697bf3d5f@rsvnor.jz0ntuaiib.h1cloud.lol:443?encryption=none&security=tls&sni=rsvnor.jz0ntuaiib.h1cloud.lol&fp=chrome&alpn=h2,http/1.1&type=xhttp&host=rsvnor.jz0ntuaiib.h1cloud.lol&path=/api/v1/bs167351/sync/&mode=packet-up&extra={"scMaxEachPostBytes":32768,"scMinPostsIntervalMs":15,"uplinkChunkSize":4096,"uplinkDataKey":"X-Media-Chunk","uplinkDataPlacement":"header","uplinkHTTPMethod":"GET","xmux":{"cMaxLifetimeMs":0,"cMaxReuseTimes":"36-96","hKeepAlivePeriod":15,"hMaxRequestTimes":"320-640","hMaxReusableSecs":"720-1800","maxConcurrency":0,"maxConnections":8},"xPaddingBytes":"96-1040","xPaddingHeader":"X-Media-Token","xPaddingKey":"_t","xPaddingMethod":"tokenish","xPaddingObfsMode":true,"xPaddingPlacement":"queryInHeader"}#RU 🇷🇺 | رادار | C804D1
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.92.143.22:443?fp=firefox&host=95e489t.pl17.hopnode.icu&pbk=tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4&security=reality&sid=1463e3da6fb051f8&sni=95e489t.pl17.hopnode.icu&type=tcp#RU 🇷🇺 | رادار | 652D31
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.92.143.22:443?type=xhttp&security=reality&path=/405a9161442e&sni=878a3bx.pl17.hopnode.icu&pbk=_NYsDQ9L1VzkIq24rFHS6jhqZS-0MoWnH1niOwlon1U&sid=5f848932f8ec5dcd#RU 🇷🇺 | رادار | 44475D
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.92.143.22:443?encryption=none&fp=&pbk=tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4&security=reality&sid=1463e3da6fb051f8&sni=95e489t.pl17.hopnode.icu&type=tcp#RU 🇷🇺 | رادار | 818D97
+vless://c12e8e70-410d-4fb5-9409-b0068b8999f4@vkmos.juk.su:443?encryption=none&type=grpc&security=tls&sni=cdn.juk.su&fp=firefox&alpn=h2&serviceName=grpc#RU 🇷🇺 | رادار | F68A7B
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?security=reality&encryption=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&headerType=none&fp=chrome&type=tcp&sni=bdc5a0t.lt4.h1clayd.click&sid=0b7a02ad3ef5b4e3#RU 🇷🇺 | رادار | 6676D2
+vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?encryption=none&type=xhttp&security=tls&sni=ru-nltw1.wemakecode.ru&fp=firefox&path=%2Fapi%2Fv2%2Fnl-xhttp%2F&host=ru-nltw1.wemakecode.ru&mode=auto&extra=%7B%22mode%22%3A%22stream-up%22%2C%22xmux%22%3A%7B%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConnections%22%3A1%7D%7D#RU 🇷🇺 | رادار | FC758A
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?path=%2Flv&security=tls&alpn=h2&encryption=none&fp=firefox&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#RU 🇷🇺 | رادار | 07E543
+vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@168.113.137.79:443?alpn=http%2F1.1&fp=ios&host=ridge79.nookandladle.xyz&path=%2Fapi%2Fridge%2Fr79-nl&security=tls&sni=ridge79.nookandladle.xyz&type=ws#RU 🇷🇺 | رادار | 8D3DE4
+vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?encryption=none&fp=chrome&host=ru-nltw1.wemakecode.ru&mode=auto&path=/api/v2/nl-xhttp/&security=tls&sni=ru-nltw1.wemakecode.ru&type=xhttp#RU 🇷🇺 | رادار | E118CA
+vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@ridge79.nookandladle.xyz:443?alpn=http%2F1.1&fp=firefox&host=ridge79.nookandladle.xyz&path=%2Fapi%2Fridge%2Fr79-nl&security=tls&sni=ridge79.nookandladle.xyz&type=ws#RU 🇷🇺 | رادار | 5DC1B3
+vless://45e66283-51ea-4184-8104-bef27b73b989@3ac64dg.msk5.hopnode.icu:443?encryption=none&fp=&pbk=4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0&security=reality&serviceName=df15f9ab7ee1&sid=36042356472229fd&sni=3ac64dg.msk5.hopnode.icu&type=grpc#RU 🇷🇺 | رادار | CCA6F0
+vless://45e66283-51ea-4184-8104-bef27b73b989@9a7c6ct.msk5.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&security=reality&sid=2c88f347d4db6b6c&sni=9a7c6ct.msk5.hopnode.icu&type=tcp#RU 🇷🇺 | رادار | 30D2BC

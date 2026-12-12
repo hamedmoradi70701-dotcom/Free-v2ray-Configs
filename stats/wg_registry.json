@@ -1,56 +1,30 @@
 {
  "keys": [
   {
-   "license": "8E5hr63s-l4RH16i5-51Ggr26U",
+   "license": "5lG0fU76-5b32dh0t-O4kD2u61",
    "account_type": "WARP+ free",
-   "created": "2026-11-17T18:58:21.424203216Z",
-   "expires": "2027-02-15T18:58:21.713977739Z",
-   "private_key": "oPb+mkOxG8Vh71GSoiTeR3ZbKrEkmLQeox0hD8EfQGo=",
-   "address": "172.16.0.2/32, 2606:4700:110:892c:20f1:d60b:b7f:4491/128",
+   "created": "2026-12-12T21:03:07.693918121Z",
+   "expires": "2027-03-12T21:03:08.132365327Z",
+   "private_key": "aPnwdKylV1OiJLNcdZfIqDfOx6yfJ+hd9F5Eo3OcIns=",
+   "address": "172.16.0.2/32, 2606:4700:110:87d6:1d99:fccb:c5fa:17f9/128",
    "dns": "1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001",
    "peer_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
-   "best_ep": "8.6.112.135:8319",
+   "best_ep": "8.6.112.168:3476",
    "best_ms": null,
    "fails": 2
   },
   {
-   "license": "df63Q70a-J073efa9-I4jK038d",
+   "license": "95w7US3Q-283oiY9M-793wybZ8",
    "account_type": "WARP+ free",
-   "created": "2026-11-17T18:58:22.378197645Z",
-   "expires": "2027-02-15T18:58:22.66482888Z",
-   "private_key": "OL6YAgQbzSNSeWLk0gTdCqXtY62TyrTpXiMLLSo1GVg=",
-   "address": "172.16.0.2/32, 2606:4700:110:8bfa:a72b:a5ad:a2f5:702c/128",
+   "created": "2026-12-12T21:03:08.783041131Z",
+   "expires": "2027-03-12T21:03:09.215598659Z",
+   "private_key": "COUF9KKoLPxAQ8zO32QCG5ypauL3Ye3/2bXYD53GhUY=",
+   "address": "172.16.0.2/32, 2606:4700:110:8aff:b045:ff95:c3a8:83e8/128",
    "dns": "1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001",
    "peer_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
-   "best_ep": "8.6.112.27:942",
+   "best_ep": "8.6.112.232:1180",
    "best_ms": null,
    "fails": 2
-  },
-  {
-   "license": "4QGi1B30-2cBIw348-502krq7L",
-   "account_type": "WARP+ free",
-   "created": "2026-11-17T19:16:30.482016735Z",
-   "expires": "2027-02-15T19:16:30.757819261Z",
-   "private_key": "0Dg71WXdRzIKMmd+ZK/uMJFYJ0GEPS6Guw7/gBWHVW0=",
-   "address": "172.16.0.2/32, 2606:4700:110:86cb:155c:298c:bb47:d098/128",
-   "dns": "1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001",
-   "peer_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
-   "best_ep": "8.6.112.132:908",
-   "best_ms": null,
-   "fails": 1
-  },
-  {
-   "license": "J5y476RF-tG210O5C-X5KhZ970",
-   "account_type": "WARP+ free",
-   "created": "2026-11-17T19:16:32.33333907Z",
-   "expires": "2027-02-15T19:16:32.611342738Z",
-   "private_key": "4G9PjTrcSfdHEB0Gg2YLHCn+eoZM7kKKfj7H5Qg2Z3g=",
-   "address": "172.16.0.2/32, 2606:4700:110:8b14:2541:21ab:cb97:f95/128",
-   "dns": "1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001",
-   "peer_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
-   "best_ep": "8.6.112.27:942",
-   "best_ms": null,
-   "fails": 1
   }
  ]
 }
