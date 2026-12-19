@@ -2,12 +2,21 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
-# رادار — AUSTRALIA (AU) — 5 configs
+# رادار — AUSTRALIA (AU) — 14 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@45.63.30.142:443?allowInsecure=1&sni=connectwithemployerstohireyouridealteam.com&type=tcp#AU 🇦🇺 | رادار | 063CD6
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@45.63.30.142:443?security=tls&sni=connectwithemployerstohireyouridealteam.com&type=tcp&headerType=none#AU 🇦🇺 | رادار | 373E2E
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@45.63.30.142:443?security=tls&sni=connectwithemployerstohireyouridealteam.com&path=/#AU 🇦🇺 | رادار | 05791C
-vless://36e89875-9c53-482b-bc41-d3890e9da176@51.161.204.244:443?flow=xtls-rprx-vision&fp=chrome&pbk=gCAazs5uxNuMZIxfDdw8wPE0nwKY4QfBfBkQveKAkEk&security=reality&sid=0ad08b47f498efd2&sni=www.cloudflare.com&type=raw#AU 🇦🇺 | رادار | 2B377C
-vless://57beeeb0-03fc-4fc9-94da-7604488a7134@v1au.mateflora.com:443?security=reality&encryption=none&pbk=7GvJVbR6BRhtrc8-rcZvB8qTFUF1LPeM_MmoZ04mBxo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=54cca3c1c1c7#AU 🇦🇺 | رادار | 4C475F
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.18.209:19999#AU 🇦🇺 | رادار | E58BD6
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.18.9:19999#AU 🇦🇺 | رادار | 0B47D7
+trojan://UX82473651@87.121.33.113:443?type=tcp&security=tls&sni=glad-mallard.otter826.click&allowInsecure=1#AU 🇦🇺 | رادار | C9B0B5
+trojan://UX82473651@87.121.33.113:443?sni=glad-mallard.otter826.click&type=tcp#AU 🇦🇺 | رادار | 23FE63
+vmess://eyJ2IjpudWxsLCJwcyI6IkFVIPCfh6bwn4e6IHwg2LHYp9iv2KfYsSB8IDA1MTU0QiIsImFkZCI6IjE1OC4xNzMuMTguMjA4IiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOiIiLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGwsIm5hbWUiOiJBVSDwn4em8J+HuiB8INix2KfYr9in2LEgfCAwNTE1NEIifQ==
+vmess://eyJhZGQiOiIxNTguMTczLjE4LjIwOCIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiQVUg8J+HpvCfh7ogfCDYsdin2K/Yp9ixIHwgMDBEMkUwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMjcwLCJwcyI6IkFVIPCfh6bwn4e6IHwg2LHYp9iv2KfYsSB8IDAwRDJFMCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9
+trojan://UX82473651@87.121.33.34:443?allowInsecure=1&sni=liked-doe.otter826.click&type=tcp#AU 🇦🇺 | رادار | 7FFBBD
+trojan://UX82473651@87.121.33.206:443?allowInsecure=1&sni=inviting-serval.otter826.click&type=tcp#AU 🇦🇺 | رادار | B4B9E8
+trojan://UX82473651@glad-mallard.otter826.click:443?type=tcp#AU 🇦🇺 | رادار | C03EEB
+trojan://UX82473651@inviting-serval.otter826.click:443?allowInsecure=1&sni=inviting-serval.otter826.click&type=tcp#AU 🇦🇺 | رادار | E3D0D7
+trojan://UX82473651@glad-mallard.otter826.click:443?allowInsecure=1&sni=glad-mallard.otter826.click&type=tcp#AU 🇦🇺 | رادار | 2F1EA6
+trojan://UX82473651@inviting-serval.otter826.click:443?allowInsecure=1&type=tcp#AU 🇦🇺 | رادار | 0D60C0
+trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#AU 🇦🇺 | رادار | DDA59F
+trojan://UX82473651@liked-doe.otter826.click:443?type=tcp#AU 🇦🇺 | رادار | C9E1D0

@@ -1,0 +1,11 @@
+#profile-title: رادار — CHINA (CN)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
+# رادار — CHINA (CN) — 3 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vmess://eyJhZGQiOiIxMjAuNDguMTMzLjE2MiIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNmZmMDhhZWUtNzA4My00YmExLWE0NTQtNDU1NWNkZThkYzE4IiwibmV0Ijoid3MiLCJwYXRoIjoiIiwicG9ydCI6IjEwMDg2IiwicHMiOiJDTiDwn4eo8J+HsyB8INix2KfYr9in2LEgfCAxOUY2NzEiLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+vmess://eyJhZGQiOiIxMjAuNDguMTMzLjE2MiIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiYzI3MzkwMDctMGI0NS00Nzk5LThjOGYtNjMyNjU5NjVkOTI2IiwibmV0Ijoid3MiLCJwYXRoIjoiLyIsInBvcnQiOiIxMDA4NiIsInBzIjoiQ04g8J+HqPCfh7MgfCDYsdin2K/Yp9ixIHwgNjA5NDk4Iiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vmess://eyJhZGQiOiIxMjAuNDguMTMzLjE2MiIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNDRlNGIxNzQtZmMzZC00NGRhLTk0YzUtNGVmMTJkZGVkZDMzIiwibmV0Ijoid3MiLCJwYXRoIjoiIiwicG9ydCI6IjEwMDg2IiwicHMiOiJDTiDwn4eo8J+HsyB8INix2KfYr9in2LEgfCBCNTE2MjkiLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=

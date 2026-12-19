@@ -4,4 +4,4 @@
 #profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
 # رادار — vlessvless — 1 configs
 # --- below: schemes sing-box cannot parse (skipped by Hiddify) ---
-vlessvless://50a87e21-f0e2-4b53-a787-91adfe748f63@48.102.168.127:443?security=reality&encryption=none&pbk=6PJlXT9xrgJP8RXfhpWDMKPh4eqGt_IZmenc_a6v0gg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gemsubbgem.world#US 🇺🇸 | رادار | 005BA1
+vlessvless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@2.27.12.161:2053?mode=auto&path=%2Fopentun-xhttp&security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&host=www.bing.com&type=xhttp&sni=www.bing.com&sid=be7988e8#NL 🇳🇱 | رادار | D039A7

@@ -1,0 +1,7 @@
+#profile-title: رادار — SSSS
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
+# رادار — ssss — 1 configs
+# --- below: schemes sing-box cannot parse (skipped by Hiddify) ---
+ssss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptZmhxMWtkc3V5eTU1aW5x@51.77.144.182:8080#FR 🇫🇷 | رادار | F2E63C

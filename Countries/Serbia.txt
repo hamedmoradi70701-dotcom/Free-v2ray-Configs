@@ -1,0 +1,13 @@
+#profile-title: رادار — SERBIA (RS)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
+# رادار — SERBIA (RS) — 5 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.210.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#RS 🇷🇸 | رادار | 8C39D3
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.210.16:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#RS 🇷🇸 | رادار | C0B3F1
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.210.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#RS 🇷🇸 | رادار | 313159
+vmess://eyJ2IjpudWxsLCJwcyI6IlJTIPCfh7fwn4e4IHwg2LHYp9iv2KfYsSB8IDZBMDZEMSIsImFkZCI6Ijg3Ljg2LjIxMC44IiwicG9ydCI6MTI3MCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOm51bGwsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6ImNocm9tZSIsIm5hbWUiOiJSUyDwn4e38J+HuCB8INix2KfYr9in2LEgfCA2QTA2RDEifQ==
+vmess://eyJhZGQiOiI4Ny44Ni4yMTAuMTUiLCJhaWQiOiIwIiwiYWxwbiI6bnVsbCwiZnAiOm51bGwsImhvc3QiOm51bGwsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlJTIPCfh7fwn4e4IHwg2LHYp9iv2KfYsSB8IEU5NDEyMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTEzNzEsInBzIjoiUlMg8J+Ht/Cfh7ggfCDYsdin2K/Yp9ixIHwgRTk0MTIwIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0=
