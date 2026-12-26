@@ -1,0 +1,18 @@
+#profile-title: رادار — PHILIPPINES (PH)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
+# رادار — PHILIPPINES (PH) — 10 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@217.119.143.11:19999#PH 🇵🇭 | رادار | 9C0F09
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@217.119.143.20:19999#PH 🇵🇭 | رادار | 8A7659
+vmess://eyJhZGQiOiIyMTcuMTE5LjE0My44IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJQSCDwn4e18J+HrSB8INix2KfYr9in2LEgfCBCNTA2NzIiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+vmess://eyJhZGQiOiIyMTcuMTE5LjE0My44IiwiYWlkIjowLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMTM3MSwicHMiOiJQSCDwn4e18J+HrSB8INix2KfYr9in2LEgfCBDRDBGMzgiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJuYW1lIjoiUEgg8J+HtfCfh60gfCDYsdin2K/Yp9ixIHwgQ0QwRjM4Iiwic2N5IjoiYXV0byJ9
+vmess://eyJhZGQiOiIyMTcuMTE5LjE0My4xMCIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJQSCDwn4e18J+HrSB8INix2KfYr9in2LEgfCA3NjhFRDQiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+vmess://eyJhZGQiOiIyMTcuMTE5LjE0My4xMCIsImFpZCI6MCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjEyNzAsInBzIjoiUEgg8J+HtfCfh60gfCDYsdin2K/Yp9ixIHwgNkIxNTk4Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwibmFtZSI6IlBIIPCfh7Xwn4etIHwg2LHYp9iv2KfYsSB8IDZCMTU5OCIsInNjeSI6ImF1dG8ifQ==
+vmess://eyJhZGQiOiIyMTcuMTE5LjE0My4xNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiUEgg8J+HtfCfh60gfCDYsdin2K/Yp9ixIHwgMUFBNDc4IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjExMzcxLCJwcyI6IlBIIPCfh7Xwn4etIHwg2LHYp9iv2KfYsSB8IDFBQTQ3OCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.119.143.18:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#PH 🇵🇭 | رادار | 792C22
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.119.143.9:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#PH 🇵🇭 | رادار | 7C6448
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.119.143.9:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#PH 🇵🇭 | رادار | B3C0C3

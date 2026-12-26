@@ -1,0 +1,9 @@
+#profile-title: رادار — SEYCHELLES (SC)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
+# رادار — SEYCHELLES (SC) — 1 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vless://53594aba-9128-4b89-b7c8-43f04dda950b@510c2143.wetaeach.ir:443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&mode=packet-up&path=/test-xhttp&security=tls&alpn=h2,http/1.1&encryption=mlkem768x25519plus.native.0rtt.A_psvzh6n6k3UZf8H4iv3sJF8Q5CY7HWxIqSyQy_akg&insecure=0&host=up.arvanpc.site&fp=chrome&type=xhttp&allowInsecure=0&sni=up.arvanpc.site#SC 🇸🇨 | رادار | 0DE4BE

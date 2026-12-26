@@ -1,56 +1,38 @@
 {
- "round": 567,
+ "round": 4364,
  "sources": [
-  {
-   "source": "https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/server.txt",
-   "grade": "A+",
-   "avg_unique_per_round": 1926.0,
-   "total_unique": 38519,
-   "rounds_window": 20,
-   "fail": 0,
-   "disabled": false
-  },
   {
    "source": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge.txt",
    "grade": "A+",
-   "avg_unique_per_round": 1874.4,
-   "total_unique": 37488,
+   "avg_unique_per_round": 1468.0,
+   "total_unique": 29360,
    "rounds_window": 20,
-   "fail": 0,
-   "disabled": false
-  },
-  {
-   "source": "https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/refs/heads/main/config/all_configs.txt",
-   "grade": "A+",
-   "avg_unique_per_round": 1243.0,
-   "total_unique": 24860,
-   "rounds_window": 20,
-   "fail": 0,
-   "disabled": false
-  },
-  {
-   "source": "https://raw.githubusercontent.com/Farid-Karimi/Config-Collector/main/vless_iran.txt",
-   "grade": "A+",
-   "avg_unique_per_round": 1141.8,
-   "total_unique": 22836,
-   "rounds_window": 20,
-   "fail": 0,
-   "disabled": false
-  },
-  {
-   "source": "https://raw.githubusercontent.com/Farid-Karimi/Config-Collector/main/ss_iran.txt",
-   "grade": "A+",
-   "avg_unique_per_round": 1060.3,
-   "total_unique": 21207,
-   "rounds_window": 20,
-   "fail": 0,
+   "fail": 1,
    "disabled": false
   },
   {
    "source": "https://raw.githubusercontent.com/Mr-Meshky/vify/main/configs/all.txt",
    "grade": "A+",
-   "avg_unique_per_round": 1048.0,
-   "total_unique": 20960,
+   "avg_unique_per_round": 1033.5,
+   "total_unique": 20669,
+   "rounds_window": 20,
+   "fail": 1,
+   "disabled": false
+  },
+  {
+   "source": "https://raw.githubusercontent.com/Farid-Karimi/Config-Collector/main/ss_iran.txt",
+   "grade": "A+",
+   "avg_unique_per_round": 946.0,
+   "total_unique": 18921,
+   "rounds_window": 20,
+   "fail": 3,
+   "disabled": false
+  },
+  {
+   "source": "https://raw.githubusercontent.com/Farid-Karimi/Config-Collector/main/vless_iran.txt",
+   "grade": "A+",
+   "avg_unique_per_round": 900.2,
+   "total_unique": 18004,
    "rounds_window": 20,
    "fail": 0,
    "disabled": false
@@ -58,8 +40,8 @@
   {
    "source": "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/all_configs.txt",
    "grade": "A+",
-   "avg_unique_per_round": 684.9,
-   "total_unique": 13697,
+   "avg_unique_per_round": 853.5,
+   "total_unique": 17069,
    "rounds_window": 20,
    "fail": 0,
    "disabled": false
@@ -67,17 +49,17 @@
   {
    "source": "https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/All_Configs_base64_Sub.txt",
    "grade": "A+",
-   "avg_unique_per_round": 612.5,
-   "total_unique": 12250,
+   "avg_unique_per_round": 566.6,
+   "total_unique": 11333,
    "rounds_window": 20,
-   "fail": 0,
+   "fail": 2,
    "disabled": false
   },
   {
    "source": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
    "grade": "A+",
-   "avg_unique_per_round": 589.5,
-   "total_unique": 11789,
+   "avg_unique_per_round": 539.2,
+   "total_unique": 10785,
    "rounds_window": 20,
    "fail": 0,
    "disabled": false
@@ -85,35 +67,17 @@
   {
    "source": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/all_sub.txt",
    "grade": "A+",
-   "avg_unique_per_round": 443.4,
-   "total_unique": 8867,
+   "avg_unique_per_round": 485.9,
+   "total_unique": 9718,
    "rounds_window": 20,
-   "fail": 0,
+   "fail": 1,
    "disabled": false
   },
   {
-   "source": "https://raw.githubusercontent.com/Farid-Karimi/Config-Collector/main/trojan_iran.txt",
+   "source": "https://raw.githubusercontent.com/iampedii/whitedns-sub/main/base64.txt",
    "grade": "A",
-   "avg_unique_per_round": 318.4,
-   "total_unique": 6369,
-   "rounds_window": 20,
-   "fail": 0,
-   "disabled": false
-  },
-  {
-   "source": "https://raw.githubusercontent.com/alireza786786/Free-V2ray-Configs/main/all_servers.txt",
-   "grade": "A",
-   "avg_unique_per_round": 239.1,
-   "total_unique": 4781,
-   "rounds_window": 20,
-   "fail": 0,
-   "disabled": false
-  },
-  {
-   "source": "https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/mix.txt",
-   "grade": "A",
-   "avg_unique_per_round": 157.4,
-   "total_unique": 3149,
+   "avg_unique_per_round": 310.9,
+   "total_unique": 6217,
    "rounds_window": 20,
    "fail": 0,
    "disabled": false
@@ -121,55 +85,82 @@
   {
    "source": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/all_servers.txt",
    "grade": "A",
-   "avg_unique_per_round": 136.3,
-   "total_unique": 2727,
+   "avg_unique_per_round": 275.9,
+   "total_unique": 5517,
+   "rounds_window": 20,
+   "fail": 1,
+   "disabled": false
+  },
+  {
+   "source": "https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/server.txt",
+   "grade": "A",
+   "avg_unique_per_round": 206.7,
+   "total_unique": 4134,
    "rounds_window": 20,
    "fail": 0,
+   "disabled": false
+  },
+  {
+   "source": "https://raw.githubusercontent.com/Farid-Karimi/Config-Collector/main/trojan_iran.txt",
+   "grade": "A",
+   "avg_unique_per_round": 200.2,
+   "total_unique": 4004,
+   "rounds_window": 20,
+   "fail": 2,
    "disabled": false
   },
   {
    "source": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt",
    "grade": "A",
-   "avg_unique_per_round": 115.8,
-   "total_unique": 2316,
+   "avg_unique_per_round": 155.4,
+   "total_unique": 3109,
    "rounds_window": 20,
-   "fail": 0,
+   "fail": 1,
+   "disabled": false
+  },
+  {
+   "source": "https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/mix.txt",
+   "grade": "A",
+   "avg_unique_per_round": 151.1,
+   "total_unique": 3022,
+   "rounds_window": 20,
+   "fail": 1,
    "disabled": false
   },
   {
    "source": "https://raw.githubusercontent.com/ShadowException/VPN/refs/heads/main/configs/VPN-cat",
    "grade": "B",
-   "avg_unique_per_round": 83.2,
-   "total_unique": 1664,
+   "avg_unique_per_round": 91.2,
+   "total_unique": 1825,
    "rounds_window": 20,
-   "fail": 0,
+   "fail": 2,
    "disabled": false
   },
   {
-   "source": "https://raw.githubusercontent.com/ssrsub/ssr/master/v2ray",
+   "source": "https://raw.githubusercontent.com/Danialsamadi/v2go/main/AllConfigsSub.txt",
    "grade": "B",
-   "avg_unique_per_round": 73.3,
-   "total_unique": 1466,
+   "avg_unique_per_round": 67.2,
+   "total_unique": 1343,
    "rounds_window": 20,
-   "fail": 0,
-   "disabled": false
-  },
-  {
-   "source": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.txt",
-   "grade": "B",
-   "avg_unique_per_round": 65.0,
-   "total_unique": 1299,
-   "rounds_window": 20,
-   "fail": 0,
+   "fail": 3,
    "disabled": false
   },
   {
    "source": "https://raw.githubusercontent.com/Farid-Karimi/Config-Collector/main/vmess_iran.txt",
    "grade": "B",
-   "avg_unique_per_round": 43.0,
-   "total_unique": 860,
+   "avg_unique_per_round": 53.8,
+   "total_unique": 1075,
    "rounds_window": 20,
-   "fail": 0,
+   "fail": 1,
+   "disabled": false
+  },
+  {
+   "source": "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt",
+   "grade": "B",
+   "avg_unique_per_round": 48.0,
+   "total_unique": 959,
+   "rounds_window": 20,
+   "fail": 3,
    "disabled": false
   },
   {
@@ -178,14 +169,23 @@
    "avg_unique_per_round": 42.0,
    "total_unique": 840,
    "rounds_window": 20,
-   "fail": 0,
+   "fail": 3,
    "disabled": false
   },
   {
-   "source": "https://raw.githubusercontent.com/Danialsamadi/v2go/main/AllConfigsSub.txt",
+   "source": "https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/main/mix/sub.html",
    "grade": "B",
-   "avg_unique_per_round": 32.0,
-   "total_unique": 640,
+   "avg_unique_per_round": 30.9,
+   "total_unique": 617,
+   "rounds_window": 20,
+   "fail": 2,
+   "disabled": false
+  },
+  {
+   "source": "https://raw.githubusercontent.com/ssrsub/ssr/master/v2ray",
+   "grade": "B",
+   "avg_unique_per_round": 30.3,
+   "total_unique": 606,
    "rounds_window": 20,
    "fail": 0,
    "disabled": false
@@ -193,35 +193,8 @@
   {
    "source": "https://t.me/s/configfa",
    "grade": "B",
-   "avg_unique_per_round": 24.0,
-   "total_unique": 480,
-   "rounds_window": 20,
-   "fail": 0,
-   "disabled": false
-  },
-  {
-   "source": "https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/main/mix/sub.html",
-   "grade": "C",
-   "avg_unique_per_round": 16.8,
-   "total_unique": 335,
-   "rounds_window": 20,
-   "fail": 0,
-   "disabled": false
-  },
-  {
-   "source": "https://raw.githubusercontent.com/LalatinaHub/LatinaSub/main/result/sub",
-   "grade": "C",
-   "avg_unique_per_round": 15.2,
-   "total_unique": 305,
-   "rounds_window": 20,
-   "fail": 0,
-   "disabled": false
-  },
-  {
-   "source": "https://raw.githubusercontent.com/iampedii/whitedns-sub/main/base64.txt",
-   "grade": "C",
-   "avg_unique_per_round": 14.0,
-   "total_unique": 280,
+   "avg_unique_per_round": 24.2,
+   "total_unique": 484,
    "rounds_window": 20,
    "fail": 0,
    "disabled": false
@@ -229,8 +202,8 @@
   {
    "source": "https://t.me/s/v2ray_collector",
    "grade": "C",
-   "avg_unique_per_round": 11.3,
-   "total_unique": 227,
+   "avg_unique_per_round": 15.4,
+   "total_unique": 309,
    "rounds_window": 20,
    "fail": 0,
    "disabled": false
@@ -238,56 +211,38 @@
   {
    "source": "https://raw.githubusercontent.com/freefq/free/master/v2",
    "grade": "C",
-   "avg_unique_per_round": 8.0,
-   "total_unique": 160,
+   "avg_unique_per_round": 11.8,
+   "total_unique": 235,
    "rounds_window": 20,
    "fail": 0,
    "disabled": false
   },
   {
-   "source": "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt",
-   "grade": "C",
-   "avg_unique_per_round": 5.8,
-   "total_unique": 115,
+   "source": "https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/refs/heads/main/config/all_configs.txt",
+   "grade": "☠️",
+   "avg_unique_per_round": 594.1,
+   "total_unique": 11883,
    "rounds_window": 20,
-   "fail": 0,
-   "disabled": false
+   "fail": 10,
+   "disabled": true
   },
   {
-   "source": "https://raw.githubusercontent.com/roosterkid/openproxylist/refs/heads/main/V2RAY_BASE64.txt",
-   "grade": "C",
-   "avg_unique_per_round": 4.5,
-   "total_unique": 91,
+   "source": "https://raw.githubusercontent.com/alireza786786/Free-V2ray-Configs/main/all_servers.txt",
+   "grade": "☠️",
+   "avg_unique_per_round": 65.1,
+   "total_unique": 1302,
    "rounds_window": 20,
-   "fail": 0,
-   "disabled": false
+   "fail": 11,
+   "disabled": true
   },
   {
-   "source": "https://t.me/s/mdvpnsec",
-   "grade": "D",
-   "avg_unique_per_round": 2.4,
-   "total_unique": 48,
+   "source": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.txt",
+   "grade": "☠️",
+   "avg_unique_per_round": 26.5,
+   "total_unique": 530,
    "rounds_window": 20,
    "fail": 0,
-   "disabled": false
-  },
-  {
-   "source": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
-   "grade": "D",
-   "avg_unique_per_round": 1.4,
-   "total_unique": 28,
-   "rounds_window": 20,
-   "fail": 0,
-   "disabled": false
-  },
-  {
-   "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt",
-   "grade": "D",
-   "avg_unique_per_round": 1.0,
-   "total_unique": 20,
-   "rounds_window": 20,
-   "fail": 0,
-   "disabled": false
+   "disabled": true
   },
   {
    "source": "https://raw.githubusercontent.com/roosterkid/openproxylist/refs/heads/main/V2RAY_RAW.txt",
@@ -296,6 +251,51 @@
    "total_unique": 108,
    "rounds_window": 20,
    "fail": 0,
+   "disabled": true
+  },
+  {
+   "source": "https://raw.githubusercontent.com/LalatinaHub/LatinaSub/main/result/sub",
+   "grade": "☠️",
+   "avg_unique_per_round": 1.8,
+   "total_unique": 36,
+   "rounds_window": 20,
+   "fail": 0,
+   "disabled": true
+  },
+  {
+   "source": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
+   "grade": "☠️",
+   "avg_unique_per_round": 1.1,
+   "total_unique": 23,
+   "rounds_window": 20,
+   "fail": 0,
+   "disabled": true
+  },
+  {
+   "source": "https://raw.githubusercontent.com/roosterkid/openproxylist/refs/heads/main/V2RAY_BASE64.txt",
+   "grade": "☠️",
+   "avg_unique_per_round": 1.1,
+   "total_unique": 22,
+   "rounds_window": 20,
+   "fail": 0,
+   "disabled": true
+  },
+  {
+   "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt",
+   "grade": "☠️",
+   "avg_unique_per_round": 0.5,
+   "total_unique": 10,
+   "rounds_window": 20,
+   "fail": 0,
+   "disabled": true
+  },
+  {
+   "source": "https://t.me/s/mdvpnsec",
+   "grade": "☠️",
+   "avg_unique_per_round": 0.5,
+   "total_unique": 10,
+   "rounds_window": 20,
+   "fail": 5,
    "disabled": true
   },
   {

@@ -2,17 +2,12 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
-# رادار — PORTUGAL (PT) — 10 configs
+# رادار — PORTUGAL (PT) — 5 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-vless://98a24806-141a-43d3-b094-bd66c4eb93b8@198.16.113.220:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&fp=firefox&security=reality&pbk=8NkTRxC5Q7bptx-8ADobkuhPK-ZN0kEEbzv6tCFGMzE&sid=69984b9e02545831#PT 🇵🇹 | رادار | 6EF3E1
-vless://98a24806-141a-43d3-b094-bd66c4eb93b8@198.16.113.221:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&fp=firefox&security=reality&pbk=8NkTRxC5Q7bptx-8ADobkuhPK-ZN0kEEbzv6tCFGMzE&sid=69984b9e02545831#PT 🇵🇹 | رادار | DC60C3
-vless://eb6fbbdd-669b-4055-9379-4eeba938578a@198.16.113.222:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=8NkTRxC5Q7bptx-8ADobkuhPK-ZN0kEEbzv6tCFGMzE&sid=69984b9e02545831&type=tcp#PT 🇵🇹 | رادار | 278694
-vless://eb6fbbdd-669b-4055-9379-4eeba938578a@198.16.113.219:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=8NkTRxC5Q7bptx-8ADobkuhPK-ZN0kEEbzv6tCFGMzE&sid=69984b9e02545831&type=tcp#PT 🇵🇹 | رادار | 1EB8B5
-vless://eb6fbbdd-669b-4055-9379-4eeba938578a@198.16.113.221:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=8NkTRxC5Q7bptx-8ADobkuhPK-ZN0kEEbzv6tCFGMzE&sid=69984b9e02545831&type=tcp#PT 🇵🇹 | رادار | 1778D4
-vless://eb6fbbdd-669b-4055-9379-4eeba938578a@198.16.113.220:8443?security=reality&encryption=none&pbk=8NkTRxC5Q7bptx-8ADobkuhPK-ZN0kEEbzv6tCFGMzE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=69984b9e02545831#PT 🇵🇹 | رادار | 3B95A4
-vless://98a24806-141a-43d3-b094-bd66c4eb93b8@198.16.113.222:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&fp=firefox&security=reality&pbk=8NkTRxC5Q7bptx-8ADobkuhPK-ZN0kEEbzv6tCFGMzE&sid=69984b9e02545831#PT 🇵🇹 | رادار | 4E494F
-vless://98a24806-141a-43d3-b094-bd66c4eb93b8@198.16.113.218:8443?security=reality&encryption=none&pbk=8NkTRxC5Q7bptx-8ADobkuhPK-ZN0kEEbzv6tCFGMzE&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=69984b9e02545831#PT 🇵🇹 | رادار | D7157A
-vless://e3e0e1c3-599e-4ae1-8ad4-d9e90effacc4@198.16.113.219:8443?security=reality&type=tcp&packetEncoding=xudp&sni=www.apple.com&fp=chrome&flow=xtls-rprx-vision&sid=69984b9e02545831&pbk=8NkTRxC5Q7bptx-8ADobkuhPK-ZN0kEEbzv6tCFGMzE#PT 🇵🇹 | رادار | 064579
-vless://e3e0e1c3-599e-4ae1-8ad4-d9e90effacc4@198.16.113.219:8443?flow=xtls-rprx-vision&fp=chrome&host=www.apple.com&path=%2F&pbk=8NkTRxC5Q7bptx-8ADobkuhPK-ZN0kEEbzv6tCFGMzE&security=reality&sid=69984b9e02545831&sni=www.apple.com&type=tcp#PT 🇵🇹 | رادار | 0E4F16
+vless://9e5ca10a-8a82-4479-80de-c4f6045ff888@188.241.16.211:443?encryption=none&flow=xtls-rprx-vision&pbk=LlFiL8hk33yWWUgW_mTrTizRE4VD4TQV8sKuRXiIYB4&security=reality&sid=737ab3e088bc33c4&sni=www.ubuntu.com&type=tcp#PT 🇵🇹 | رادار | 6F6058
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.231.233.146:19999#PT 🇵🇹 | رادار | EB316B
+vmess://eyJhZGQiOiIxODUuMjIyLjIwMy4xNyIsImFpZCI6IjAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJQVCDwn4e18J+HuSB8INix2KfYr9in2LEgfCBFQ0JERDUiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoxMjcwLCJwcyI6IlBUIPCfh7Xwn4e5IHwg2LHYp9iv2KfYsSB8IEVDQkRENSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiJ9
+vmess://eyJhZGQiOiIxODUuMjIyLjIwMy42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5hbWUiOiJQVCDwn4e18J+HuSB8INix2KfYr9in2LEgfCAyM0FCNkIiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6MTEzNzEsInBzIjoiUFQg8J+HtfCfh7kgfCDYsdin2K/Yp9ixIHwgMjNBQjZCIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
+vmess://eyJhZGQiOiIxODUuMjIyLjIwMy44IiwiYWlkIjoiMCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlBUIPCfh7Xwn4e5IHwg2LHYp9iv2KfYsSB8IDQ1MjAzNSIsIm5ldCI6InRjcCIsInBvcnQiOjEyNzAsInBzIjoiUFQg8J+HtfCfh7kgfCDYsdin2K/Yp9ixIHwgNDUyMDM1Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIn0=

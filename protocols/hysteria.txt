@@ -2,11 +2,21 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
-# رادار — hysteria — 7 configs
-hysteria://163.172.117.163:36699?alpn=h3&auth=dongtaiwang.com&downmbps=55&insecure=1&upmbps=11&x_toolall-mihomo=true&udp=true#FR 🇫🇷 | رادار | 21AEFE
-hysteria://198.200.57.142:22335?alpn=h3&auth=github.com/Alvin9999-newpac/fanqiang&downmbps=55&insecure=1&upmbps=11&x_toolall-mihomo=true&udp=true#US 🇺🇸 | رادار | E8A2D1
-hysteria://5.83.129.143:26691?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&insecure=1&upmbps=11&udp=true#DE 🇩🇪 | رادار | E1FFC4
-hysteria://5.83.129.90:54177?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=apple.com&insecure=1&peer=apple.com&upmbps=11&udp=true#DE 🇩🇪 | رادار | B26946
-hysteria://62.210.28.175:24667?alpn=h3&auth_str=dongtaiwang.com&downmbps=55&obfsParam=&insecure=1&peer=&upmbps=11&disable_sni=true#FR 🇫🇷 | رادار | 6A95D7
-hysteria://62.210.70.191:24667?alpn=h3&auth_str=dongtaiwang.com&downmbps=50&obfsParam=&insecure=1&peer=&upmbps=10&disable_sni=true#FR 🇫🇷 | رادار | 727A71
-hysteria://dongtaiwang.com@5.83.129.143:26691?upmbps=11&downmbps=55&security=tls&insecure=1&alpn=h3#DE 🇩🇪 | رادار | 3EB3E2
+# رادار — hysteria — 17 configs
+hysteria://137.175.82.41:25671?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=bing.com&insecure=1&peer=bing.com&upmbps=11&x_toolall-mihomo=true&udp=true#US 🇺🇸 | رادار | 0AF61B
+hysteria://137.175.82.41:25673?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=bing.com&insecure=1&peer=bing.com&upmbps=11&x_toolall-mihomo=true&udp=true#US 🇺🇸 | رادار | 35C9FB
+hysteria://137.175.82.41:25674?alpn=h3&auth=dongtaiwang.com&downmbps=20&insecure=1&upmbps=20&x_toolall-mihomo=true&udp=true#US 🇺🇸 | رادار | E07A59
+hysteria://137.175.82.41:45678?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=bing.com&insecure=1&peer=bing.com&upmbps=11&x_toolall-mihomo=true&udp=true#US 🇺🇸 | رادار | A1D005
+hysteria://137.175.82.43:20022?alpn=h3&auth=dongtaiwang.com&downmbps=20&protocol=udp&insecure=1&upmbps=20&x_toolall-mihomo=true&udp=true#US 🇺🇸 | رادار | 10D9F2
+hysteria://137.175.82.43:25672?alpn=h3&auth=dongtaiwang.com&downmbps=55&insecure=1&upmbps=11&x_toolall-mihomo=true&udp=true#US 🇺🇸 | رادار | 65FBDB
+hysteria://137.175.82.44:25673?alpn=h3&auth=dongtaiwang.com&downmbps=55&insecure=1&upmbps=11&x_toolall-mihomo=true&udp=true#US 🇺🇸 | رادار | D80E6B
+hysteria://163.172.117.163:36699?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=bing.com&insecure=1&peer=bing.com&sub_tag=noCache&upmbps=11&udp=true#FR 🇫🇷 | رادار | 21AEFE
+hysteria://195.154.44.227:55668?alpn=h3&auth=github.com/Alvin9999-newpac/fanqiang&downmbps=20&insecure=1&upmbps=20&x_toolall-mihomo=true&udp=true#FR 🇫🇷 | رادار | DF429A
+hysteria://198.200.57.142:22335?alpn=h3&auth=github.com/Alvin9999-newpac/fanqiang&downmbps=55&password=github.com%2FAlvin9999-newpac%2Ffanqiang&servername=bing.com&insecure=1&peer=bing.com&sub_tag=noCache&udp=true&upmbps=11#US 🇺🇸 | رادار | E8A2D1
+hysteria://204.202.24.20:35678?alpn=h3&auth=dongtaiwang.com&downmbps=100&insecure=1&upmbps=100&x_toolall-mihomo=true&udp=true#US 🇺🇸 | رادار | D4BE67
+hysteria://204.202.24.21:35678?alpn=h3&auth=dongtaiwang.com&downmbps=20&password=dongtaiwang.com&servername=www.bing.com&insecure=1&peer=www.bing.com&upmbps=20&x_toolall-mihomo=true&udp=true#US 🇺🇸 | رادار | 2DBFDA
+hysteria://204.202.24.22:35678?alpn=h3&auth_str=dongtaiwang.com&downmbps=20&obfsParam=&insecure=1&peer=www.bing.com&sub_tag=noCache&upmbps=20&udp=true&auth=dongtaiwang.com#US 🇺🇸 | رادار | 5C380F
+hysteria://38.174.184.195:25674?alpn=h3&auth_str=dongtaiwang.com&downmbps=20&obfsParam=&insecure=1&peer=bing.com&upmbps=20&udp=true&auth=dongtaiwang.com#US 🇺🇸 | رادار | 76B1FF
+hysteria://38.6.222.131:11008?alpn=h3&auth=dongtaiwang.com&downmbps=55&insecure=1&upmbps=11&x_toolall-mihomo=true&udp=true#US 🇺🇸 | رادار | 51143B
+hysteria://38.6.222.132:11008?alpn=h3&auth=dongtaiwang.com&downmbps=55&insecure=1&upmbps=11&x_toolall-mihomo=true&udp=true#US 🇺🇸 | رادار | BB5D7A
+hysteria://62.210.70.191:33221?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=bing.com&insecure=1&peer=bing.com&upmbps=11&x_toolall-mihomo=true&udp=true#FR 🇫🇷 | رادار | 0DDE85

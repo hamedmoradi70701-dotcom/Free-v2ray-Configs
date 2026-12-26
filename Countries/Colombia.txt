@@ -1,0 +1,10 @@
+#profile-title: رادار — COLOMBIA (CO)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
+# رادار — COLOMBIA (CO) — 2 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vmess://eyJhZGQiOiI3OC4xMDUuMTE0LjE1IiwiYWlkIjoiMCIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMTM3MSwicHMiOiJDTyDwn4eo8J+HtCB8INix2KfYr9in2LEgfCA4ODMwNjMiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0ZXN0X25hbWUiOiIzMyIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJuYW1lIjoiQ08g8J+HqPCfh7QgfCDYsdin2K/Yp9ixIHwgODgzMDYzIn0=
+vmess://eyJhZGQiOiI3OC4xMDUuMTE0LjgiLCJhaWQiOiIwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiQ08g8J+HqPCfh7QgfCDYsdin2K/Yp9ixIHwgMjhGRUFDIiwibmV0IjoidGNwIiwicG9ydCI6MTI3MCwicHMiOiJDTyDwn4eo8J+HtCB8INix2KfYr9in2LEgfCAyOEZFQUMiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIifQ==

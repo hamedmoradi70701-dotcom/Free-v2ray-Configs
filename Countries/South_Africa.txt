@@ -2,13 +2,15 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
-# رادار — SOUTH AFRICA (ZA) — 6 configs
+# رادار — SOUTH AFRICA (ZA) — 8 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYc3k4T3g0eU9WM3hMbHB4dGp6czNY@102.133.165.160:16233#ZA 🇿🇦 | رادار | 6BDFB5
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXVFFsdzBEWUhwNlFRam93@40.123.240.235:443#ZA 🇿🇦 | رادار | EF1435
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#ZA 🇿🇦 | رادار | 4A412B
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpNOFoySTduR2pobXdoeTJt@40.123.254.236:443?#ZA 🇿🇦 | رادار | C2CAA1
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@139.84.231.142:443?security=tls&sni=explorecareerpathsandunlockprofessionalsuccesstoday.com&type=tcp&headerType=none#ZA 🇿🇦 | رادار | AF6AB4
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@139.84.231.142:443?sni=explorecareerpathsandunlockprofessionalsuccesstoday.com&type=tcp&fp=chrome#ZA 🇿🇦 | رادار | F7DB86
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowRTNGNWhWVzF1VWZORVZ1@20.164.213.197:443#ZA 🇿🇦 | رادار | EE34E4
+vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform115.golnamakcert.top:80?security=none&type=ws&path=%2Fplatform115&host=platform115.halalkhor.info#ZA 🇿🇦 | رادار | B407AD
+vmess://eyJhZGQiOiIyMTcuMjE3LjIwNy42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJaQSDwn4e/8J+HpiB8INix2KfYr9in2LEgfCA2NjRBM0IiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTEzNzEsInBzIjoiWkEg8J+Hv/Cfh6YgfCDYsdin2K/Yp9ixIHwgNjY0QTNCIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vmess://eyJhZGQiOiIyMTcuMjE3LjIwNy44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmFtZSI6IlpBIPCfh7/wn4emIHwg2LHYp9iv2KfYsSB8IEQ4MDY1NSIsIm5ldCI6InRjcCIsInBvcnQiOjEyNzAsInBzIjoiWkEg8J+Hv/Cfh6YgfCDYsdin2K/Yp9ixIHwgRDgwNjU1Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vmess://eyJhZGQiOiIyMTcuMjE3LjIwNy4xNyIsImFpZCI6IjAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJaQSDwn4e/8J+HpiB8INix2KfYr9in2LEgfCBCQjY5RDIiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoxMjcwLCJwcyI6IlpBIPCfh7/wn4emIHwg2LHYp9iv2KfYsSB8IEJCNjlEMiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiJ9
+vmess://eyJhZGQiOiIyMTcuMjE3LjIwNy4xNSIsImFpZCI6IjAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJaQSDwn4e/8J+HpiB8INix2KfYr9in2LEgfCAyODIxNjAiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoxMTM3MSwicHMiOiJaQSDwn4e/8J+HpiB8INix2KfYr9in2LEgfCAyODIxNjAiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIifQ==
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@129.232.175.90:8443?security=reality&type=tcp&sni=adfstat.yandex.ru&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#ZA 🇿🇦 | رادار | D16A62

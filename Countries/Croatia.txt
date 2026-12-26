@@ -1,0 +1,12 @@
+#profile-title: رادار — CROATIA (HR)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
+# رادار — CROATIA (HR) — 4 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.47.142.9:19999#HR 🇭🇷 | رادار | 863D1E
+vmess://eyJhZGQiOiI4Mi40Ny4xNDIuMTciLCJhaWQiOiIwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoxMjcwLCJwcyI6IkhSIPCfh63wn4e3IHwg2LHYp9iv2KfYsSB8IDczOUQyNSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiIsIm5hbWUiOiJIUiDwn4et8J+HtyB8INix2KfYr9in2LEgfCA3MzlEMjUifQ==
+vmess://eyJhZGQiOiI4Mi40Ny4xNDIuNiIsImFpZCI6IjAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJIUiDwn4et8J+HtyB8INix2KfYr9in2LEgfCAyMjlBMUEiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoxMTM3MSwicHMiOiJIUiDwn4et8J+HtyB8INix2KfYr9in2LEgfCAyMjlBMUEiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIifQ==
+vmess://eyJhZGQiOiI4Mi40Ny4xNDIuOCIsImFpZCI6IjAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOjEyNzAsInBzIjoiSFIg8J+HrfCfh7cgfCDYsdin2K/Yp9ixIHwgOUU3NDUyIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIiwibmFtZSI6IkhSIPCfh63wn4e3IHwg2LHYp9iv2KfYsSB8IDlFNzQ1MiJ9

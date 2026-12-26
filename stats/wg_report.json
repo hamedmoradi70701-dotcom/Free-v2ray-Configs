@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-17T19:16:30Z",
+ "generated_at": "2026-12-26T23:32:24Z",
  "tools_ok": true,
  "minted": 2,
  "keys_active": 4,
@@ -9,110 +9,110 @@
   {
    "ok": false,
    "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
-   "license": "f15p4at6-87nU42YV-Y3K90wV8",
-   "endpoint": "8.6.112.162:987"
-  },
-  {
-   "ok": false,
-   "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
-   "license": "f15p4at6-87nU42YV-Y3K90wV8",
-   "endpoint": "8.6.112.31:3581"
-  },
-  {
-   "ok": false,
-   "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
-   "license": "f15p4at6-87nU42YV-Y3K90wV8",
-   "endpoint": "8.6.112.208:2408"
-  },
-  {
-   "ok": false,
-   "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
-   "license": "U67Yv2N9-9s21TV3k-P93tM1V4",
-   "endpoint": "8.6.112.45:5279"
-  },
-  {
-   "ok": false,
-   "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
-   "license": "U67Yv2N9-9s21TV3k-P93tM1V4",
-   "endpoint": "8.6.112.55:854"
-  },
-  {
-   "ok": false,
-   "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
-   "license": "U67Yv2N9-9s21TV3k-P93tM1V4",
-   "endpoint": "8.6.112.168:934"
-  },
-  {
-   "ok": false,
-   "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
-   "license": "8E5hr63s-l4RH16i5-51Ggr26U",
-   "endpoint": "8.6.112.135:8319"
-  },
-  {
-   "ok": false,
-   "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
-   "license": "8E5hr63s-l4RH16i5-51Ggr26U",
-   "endpoint": "8.6.112.42:1010"
-  },
-  {
-   "ok": false,
-   "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
-   "license": "8E5hr63s-l4RH16i5-51Ggr26U",
+   "license": "H47Bk80y-158k7Tst-7Zbc5t42",
    "endpoint": "8.6.112.96:4198"
   },
   {
    "ok": false,
    "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
-   "license": "df63Q70a-J073efa9-I4jK038d",
-   "endpoint": "8.6.112.27:942"
+   "license": "H47Bk80y-158k7Tst-7Zbc5t42",
+   "endpoint": "8.6.112.31:3581"
   },
   {
    "ok": false,
    "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
-   "license": "df63Q70a-J073efa9-I4jK038d",
-   "endpoint": "8.6.112.138:8886"
+   "license": "H47Bk80y-158k7Tst-7Zbc5t42",
+   "endpoint": "8.6.112.237:3138"
   },
   {
    "ok": false,
    "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
-   "license": "df63Q70a-J073efa9-I4jK038d",
-   "endpoint": "8.6.112.44:1018"
+   "license": "r2H46nT5-134lbH8m-N836gAj0",
+   "endpoint": "8.6.112.10:1701"
   },
   {
    "ok": false,
    "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
-   "license": "4QGi1B30-2cBIw348-502krq7L",
-   "endpoint": "8.6.112.132:908"
+   "license": "r2H46nT5-134lbH8m-N836gAj0",
+   "endpoint": "8.6.112.217:864"
   },
   {
    "ok": false,
    "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
-   "license": "4QGi1B30-2cBIw348-502krq7L",
-   "endpoint": "8.6.112.161:7152"
+   "license": "r2H46nT5-134lbH8m-N836gAj0",
+   "endpoint": "8.6.112.121:500"
   },
   {
    "ok": false,
    "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
-   "license": "4QGi1B30-2cBIw348-502krq7L",
-   "endpoint": "8.6.112.230:1014"
+   "license": "A93x0N6e-3FxI794d-5j7eB4I8",
+   "endpoint": "8.6.112.217:864"
   },
   {
    "ok": false,
    "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
-   "license": "J5y476RF-tG210O5C-X5KhZ970",
-   "endpoint": "8.6.112.27:942"
+   "license": "A93x0N6e-3FxI794d-5j7eB4I8",
+   "endpoint": "8.6.112.132:8854"
   },
   {
    "ok": false,
    "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
-   "license": "J5y476RF-tG210O5C-X5KhZ970",
-   "endpoint": "8.6.112.13:4177"
+   "license": "A93x0N6e-3FxI794d-5j7eB4I8",
+   "endpoint": "8.6.112.146:942"
   },
   {
    "ok": false,
    "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
-   "license": "J5y476RF-tG210O5C-X5KhZ970",
+   "license": "I13MTV40-4gy6c1o2-3O748cHW",
+   "endpoint": "8.6.112.46:903"
+  },
+  {
+   "ok": false,
+   "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
+   "license": "I13MTV40-4gy6c1o2-3O748cHW",
+   "endpoint": "8.6.112.10:1701"
+  },
+  {
+   "ok": false,
+   "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
+   "license": "I13MTV40-4gy6c1o2-3O748cHW",
+   "endpoint": "8.6.112.152:942"
+  },
+  {
+   "ok": false,
+   "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
+   "license": "Fs5zZ106-Y7ab5I96-83yGB7E4",
+   "endpoint": "8.6.112.40:7559"
+  },
+  {
+   "ok": false,
+   "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
+   "license": "Fs5zZ106-Y7ab5I96-83yGB7E4",
+   "endpoint": "8.6.112.104:878"
+  },
+  {
+   "ok": false,
+   "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
+   "license": "Fs5zZ106-Y7ab5I96-83yGB7E4",
+   "endpoint": "8.6.112.168:3476"
+  },
+  {
+   "ok": false,
+   "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
+   "license": "nU3LS910-359LptO6-EFcp2805",
+   "endpoint": "8.6.112.14:1074"
+  },
+  {
+   "ok": false,
+   "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
+   "license": "nU3LS910-359LptO6-EFcp2805",
    "endpoint": "8.6.112.213:1014"
+  },
+  {
+   "ok": false,
+   "error": "wg-up: /usr/bin/wg-quick: line 40: /tmp/wgr0.conf: Permission denied\n",
+   "license": "nU3LS910-359LptO6-EFcp2805",
+   "endpoint": "8.6.112.131:8886"
   }
  ]
 }
