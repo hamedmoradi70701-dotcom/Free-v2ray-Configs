@@ -1,0 +1,10 @@
+#profile-title: رادار — SAUDI ARABIA (SA)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/hamedmoradi70701-dotcom/Free-v2ray-Configs
+# رادار — SAUDI ARABIA (SA) — 2 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vless://02889acc-ec94-4529-bb57-1ea9c0c82d92@130.94.120.81:443?&security=reality&flow=xtls-rprx-vision&pbk=H9m_8VF9PWF2NTCNCJT38h3zFB5rj0rC33NI56UVQ2w&sid=bab903504066c4ca&fp=chrome&sni=www.ubuntu.com&type=tcp&headerType=none&host=www.ubuntu.com&path=%2F#SA 🇸🇦 | رادار | 788216
+vless://a08a6704-b6c0-4893-bdf2-da13f935e58f@185.253.118.245:443?encryption=none&flow=xtls-rprx-vision&pbk=kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw&security=reality&sid=cd62f7ddf72a2dcc&sni=www.ubuntu.com&type=tcp#SA 🇸🇦 | رادار | C67FD2

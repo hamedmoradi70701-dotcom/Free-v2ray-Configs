@@ -1,2 +1,4 @@
-# رادار — ALL BROKEN/dummy — 1 configs
+# رادار — ALL BROKEN/dummy — 3 configs
+vless://00000000-0000-0000-0000-000000000000@47.77.216.98:443?security=reality&type=tcp&sni=www.bing.com&fp=firefox&sid=6855792d0b9093d4&pbk=gX_whckmYG2mPhzQsQdMY6gJdTBlTN0AoTe8aRYnNzs#%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%40WhiteDNS%20%7C%20US3072%7C1.2MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-US
+vless://00000000-0000-0000-0000-000000000000@47.77.216.98:443?security=reality&type=raw&sni=www.bing.com&fp=firefox&sid=6855792d0b9093d4&pbk=gX_whckmYG2mPhzQsQdMY6gJdTBlTN0AoTe8aRYnNzs#%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%40WhiteDNS%20%7C%20US3092%7C1006KB%2Fs%7CDNSOK%7CGPT%E2%81%BA-US
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1?security=&encryption=none&headerType=&type=tcp#🔗 TG: @vpn_cat

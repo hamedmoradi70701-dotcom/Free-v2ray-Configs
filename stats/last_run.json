@@ -1,9 +1,9 @@
 {
-  "ts": "2026-11-17T19:16:30.148752+00:00",
-  "verified_count": 1039,
-  "prev_verified_count": 1046,
+  "ts": "2027-01-02T11:43:41.682617+00:00",
+  "verified_count": 2592,
+  "prev_verified_count": 2609,
   "drop_pct": 0.7,
   "dead_sources": [],
-  "sources_ok": 32,
+  "sources_ok": 23,
   "sources_total": 40
 }
